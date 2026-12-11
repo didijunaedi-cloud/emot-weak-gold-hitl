@@ -1,0 +1,20 @@
+{
+ "title": "Weak versus Gold Labels: Human-in-the-Loop Routing Diagnosis for Emotion and Aspect Classification of Indonesian Text (code and data)",
+ "upload_type": "dataset",
+ "license": "cc-by-4.0",
+ "creators": [
+  {
+   "name": "Junaedi, Didi"
+  },
+  {
+   "name": "Pujiyanto, Eko"
+  },
+  {
+   "name": "Hisjam, Muh"
+  },
+  {
+   "name": "Damayanti, Retno Wulan"
+  }
+ ],
+ "description": "Text-free gold labels, per-seed predictions and analysis code. Data, results and figures: CC BY 4.0 (LICENSE-DATA.md). Source code: MIT License (LICENSE). Comment texts are not included."
+}
