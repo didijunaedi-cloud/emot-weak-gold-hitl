@@ -1,0 +1,10 @@
+Power at N = 100, error prevalence 0.83
+ AUROC 0.6: H0-variance 0.253 | H0 crit + H1 var 0.238 | H1-variance 0.284 | Monte Carlo 0.247
+ AUROC 0.65: H0-variance 0.493 | H0 crit + H1 var 0.492 | H1-variance 0.599 | Monte Carlo 0.505
+N for 80% power at AUROC 0.60
+ prevalence 0.50: H0-var 265 | H1-var 250 | Monte Carlo 270
+ prevalence 0.60: H0-var 275 | H1-var 255 | Monte Carlo 270
+ prevalence 0.70: H0-var 315 | H1-var 285 | Monte Carlo 310
+ prevalence 0.80: H0-var 410 | H1-var 360 | Monte Carlo 390
+ prevalence 0.83: H0-var 465 | H1-var 405 | Monte Carlo 460
+ prevalence 0.90: H0-var 730 | H1-var 620 | Monte Carlo 710

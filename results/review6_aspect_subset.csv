@@ -1,0 +1,4 @@
+subset,n,acc_gold,auroc_conf_gold,macroF1
+all,100.0,0.5375,0.5669,0.4023
+fallback (no keyword),44.0,0.6932,0.6609,0.2401
+keyword matched,56.0,0.4152,0.5422,0.3743

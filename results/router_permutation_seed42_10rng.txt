@@ -1,0 +1,13 @@
+observed CV AUROC seed42: 0.6598
+standardized coefficients (full fit): {'deadlock': np.float64(0.039), 'lowconf': np.float64(0.239), '1-conf_emo': np.float64(0.501), '1-conf_asp': np.float64(0.147), '1-min': np.float64(-1.358), 'len_words': np.float64(0.75)}
+RNG 0 p = 0.038
+RNG 1 p = 0.036
+RNG 2 p = 0.040
+RNG 3 p = 0.042
+RNG 4 p = 0.032
+RNG 5 p = 0.046
+RNG 6 p = 0.043
+RNG 7 p = 0.046
+RNG 8 p = 0.034
+RNG 9 p = 0.037
+range [0.032; 0.046] median 0.039

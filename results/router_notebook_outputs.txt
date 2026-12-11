@@ -1,0 +1,135 @@
+##### cell 4 output
+
+Loaded: 400 baris
+Seeds: [np.int64(13), np.int64(27), np.int64(42), np.int64(55)]
+======================================================================
+
+=== Seed 13 ===
+  err_joint rate: 0.840
+    Deadlock      AUROC=0.530  CI=[0.394;0.667]  p=0.820
+    1-conf_emo    AUROC=0.577  CI=[0.433;0.718]  p=0.350
+    1-conf_asp    AUROC=0.538  CI=[0.375;0.688]  p=0.576
+    1-min         AUROC=0.551  CI=[0.395;0.708]  p=0.506
+    1-mean        AUROC=0.565  CI=[0.417;0.717]  p=0.408
+
+=== Seed 27 ===
+  err_joint rate: 0.860
+    Deadlock      AUROC=0.606  CI=[0.447;0.740]  p=0.226
+    1-conf_emo    AUROC=0.561  CI=[0.427;0.695]  p=0.510
+    1-conf_asp    AUROC=0.471  CI=[0.278;0.663]  p=0.784
+    1-min         AUROC=0.475  CI=[0.354;0.609]  p=0.776
+    1-mean        AUROC=0.489  CI=[0.366;0.627]  p=0.922
+
+=== Seed 42 ===
+  err_joint rate: 0.830
+    Deadlock      AUROC=0.442  CI=[0.330;0.575]  p=0.554
+    1-conf_emo    AUROC=0.464  CI=[0.306;0.617]  p=0.654
+    1-conf_asp    AUROC=0.437  CI=[0.278;0.607]  p=0.464
+  ✓ 1-min         AUROC=0.325  CI=[0.202;0.474]  p=0.024
+    1-mean        AUROC=0.357  CI=[0.231;0.500]  p=0.084
+
+=== Seed 55 ===
+  err_joint rate: 0.820
+    Deadlock      AUROC=0.620  CI=[0.481;0.737]  p=0.120
+    1-conf_emo    AUROC=0.512  CI=[0.385;0.641]  p=0.814
+    1-conf_asp    AUROC=0.584  CI=[0.419;0.740]  p=0.288
+    1-min         AUROC=0.539  CI=[0.411;0.671]  p=0.622
+    1-mean        AUROC=0.532  CI=[0.392;0.664]  p=0.686
+
+======================================================================
+AGREGASI RERATA 4 SEED
+======================================================================
+            auroc_mean  auroc_std  ci_lo_min  ci_hi_max  p_median  n_signif
+signal                                                                     
+Deadlock         0.550      0.082      0.330      0.740     0.390         0
+1-conf_emo       0.529      0.051      0.306      0.718     0.582         0
+1-conf_asp       0.508      0.066      0.278      0.740     0.520         0
+1-mean           0.486      0.091      0.231      0.717     0.547         0
+1-min            0.472      0.104      0.202      0.708     0.564         1
+
+✅ Tersimpan: /content/drive/MyDrive/EMOT/outputs/gold_router_results.csv
+✅ Tersimpan: /content/drive/MyDrive/EMOT/outputs/gold_router_summary.csv
+
+##### cell 6 output
+
+Loaded: 400 baris
+Seeds: [np.int64(13), np.int64(27), np.int64(42), np.int64(55)]
+======================================================================
+
+=== Seed 13 ===
+    Logistic router  AUROC=0.423  CI=[0.289;0.579]  p=0.400
+
+=== Seed 27 ===
+    Logistic router  AUROC=0.625  CI=[0.430;0.786]  p=0.240
+
+=== Seed 42 ===
+  ✓ Logistic router  AUROC=0.660  CI=[0.496;0.814]  p=0.020
+
+=== Seed 55 ===
+    Logistic router  AUROC=0.548  CI=[0.402;0.690]  p=0.520
+
+======================================================================
+AGREGASI 4 SEED
+======================================================================
+  AUROC rerata : 0.564
+  AUROC SD     : 0.105
+  p median     : 0.320
+  n_signif     : 1 / 4
+
+✅ Tersimpan: /content/drive/MyDrive/EMOT/outputs/logistic_router_results.csv
+
+##### cell 7 output
+
+Loaded: 400 baris
+Seeds: [np.int64(13), np.int64(27), np.int64(42), np.int64(55)]
+======================================================================
+
+=== Seed 13 ===
+    Logistic router  AUROC=0.423  CI=[0.289;0.579]  p=0.360
+
+=== Seed 27 ===
+    Logistic router  AUROC=0.625  CI=[0.430;0.786]  p=0.164
+
+=== Seed 42 ===
+  ✓ Logistic router  AUROC=0.660  CI=[0.496;0.814]  p=0.040
+
+=== Seed 55 ===
+    Logistic router  AUROC=0.548  CI=[0.402;0.690]  p=0.576
+
+======================================================================
+AGREGASI 4 SEED
+======================================================================
+  AUROC rerata : 0.564
+  AUROC SD     : 0.105
+  p median     : 0.262
+  n_signif     : 1 / 4
+
+✅ Tersimpan: /content/drive/MyDrive/EMOT/outputs/logistic_router_results.csv
+
+##### cell 8 output
+
+AUROC seed 42 = 0.660
+Permutation p-value across 10 different RNG seeds:
+  rng_seed=0: p = 0.036
+  rng_seed=1: p = 0.044
+  rng_seed=2: p = 0.056
+  rng_seed=3: p = 0.048
+  rng_seed=4: p = 0.028
+  rng_seed=5: p = 0.064
+  rng_seed=6: p = 0.056
+  rng_seed=7: p = 0.048
+  rng_seed=8: p = 0.020
+  rng_seed=9: p = 0.032
+
+Rentang p: [0.020; 0.064]
+Median p:  0.046
+
+##### cell 10 output
+
+Koefisien standar (|koef| besar → fitur penting):
+  deadlock       : -0.042
+  1-conf_emo     : +0.379
+  1-conf_asp     : +0.220
+  1-min          : -1.467
+  1-mean         : +0.434
+  text_len       : +0.747

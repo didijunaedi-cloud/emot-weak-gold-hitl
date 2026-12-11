@@ -1,0 +1,8 @@
+Class,"Test set, lexicon label n (%)","Gold, lexicon label (quota) n","Gold, expert label n"
+Angry,88 (11.6%),14,6
+Sad,45 (5.9%),13,5
+Fear,28 (3.7%),20,22
+Happy,113 (14.8%),13,15
+Love,39 (5.1%),20,5
+Surprised,44 (5.8%),13,4
+Neutral,404 (53.1%),7,43

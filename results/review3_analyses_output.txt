@@ -1,0 +1,33 @@
+=== 1. CI of four-seed mean gold macro-F1 (resample gold indices, same indices for all seeds), B=10,000
+  stratified=False emotion: mean of seeds 0.205; bootstrap 95% CI [0.128 0.278]
+  stratified=False aspect: mean of seeds 0.402; bootstrap 95% CI [0.267 0.516]
+  stratified=True emotion: mean of seeds 0.205; bootstrap 95% CI [0.133 0.275]
+  stratified=True aspect: mean of seeds 0.402; bootstrap 95% CI [0.28  0.513]
+
+=== 2. Cohen kappa between experts: prevalence sensitivity (quota sample vs test-prevalence weights)
+  emotion: kappa 0.238 CI [0.131 0.349]; raw agreement 0.39; PABAK 0.288; test-prevalence-weighted kappa 0.120 CI [0.023 0.276] (weighted agreement 0.34); K=7
+     Angry      n_either   7 agree   0 (0.00)
+     Sad        n_either  15 agree   2 (0.13)
+     Fear       n_either  34 agree   9 (0.26)
+     Happy      n_either  25 agree   6 (0.24)
+     Love       n_either  16 agree   1 (0.06)
+     Surprised  n_either   9 agree   3 (0.33)
+     Neutral    n_either  55 agree  18 (0.33)
+  aspect: kappa 0.218 CI [0.077 0.35 ]; raw agreement 0.48; PABAK 0.350; test-prevalence-weighted kappa 0.119 CI [0.021 0.257] (weighted agreement 0.32); K=5
+
+=== 3. Stratified permutation sensitivity (strata = gold emotion class)
+  seed 42: stratified precision permutation p=0.954 (precision 0.797, null mean 0.836) | AUROC (stratified-permutation two-sided p): deadlock 0.442 (p=0.403), lowconf 0.414 (p=0.164), 1-conf_emo 0.464 (p=0.617), 1-conf_asp 0.437 (p=0.369), 1-min 0.325 (p=0.022), 1-mean 0.357 (p=0.056)
+  seed 13: stratified precision permutation p=0.516 (precision 0.860, null mean 0.852) | AUROC (stratified-permutation two-sided p): deadlock 0.530 (p=0.811), lowconf 0.491 (p=1.000), 1-conf_emo 0.577 (p=0.344), 1-conf_asp 0.538 (p=0.650), 1-min 0.551 (p=0.527), 1-mean 0.565 (p=0.398)
+  seed 27: stratified precision permutation p=0.131 (precision 0.912, null mean 0.870) | AUROC (stratified-permutation two-sided p): deadlock 0.606 (p=0.217), lowconf 0.581 (p=0.221), 1-conf_emo 0.561 (p=0.454), 1-conf_asp 0.471 (p=0.719), 1-min 0.475 (p=0.770), 1-mean 0.489 (p=0.892)
+  seed 55: stratified precision permutation p=0.295 (precision 0.855, null mean 0.827) | AUROC (stratified-permutation two-sided p): deadlock 0.620 (p=0.098), lowconf 0.502 (p=1.000), 1-conf_emo 0.512 (p=0.869), 1-conf_asp 0.584 (p=0.306), 1-min 0.539 (p=0.634), 1-mean 0.532 (p=0.697)
+
+=== 4. Paired AUROC drop, bootstrap stratified by gold class of each task (four-seed mean, B=10,000)
+  emotion: mean delta 0.121 95% CI [-0.028  0.27 ]
+  aspect: mean delta 0.252 95% CI [0.102 0.391]
+
+=== 5. Error rates per seed
+  seed 42: emotion error 0.730 aspect error 0.450 joint error 0.830 (n joint wrong 83, joint correct 17)
+  seed 13: emotion error 0.730 aspect error 0.470 joint error 0.840 (n joint wrong 84, joint correct 16)
+  seed 27: emotion error 0.750 aspect error 0.460 joint error 0.860 (n joint wrong 86, joint correct 14)
+  seed 55: emotion error 0.710 aspect error 0.470 joint error 0.820 (n joint wrong 82, joint correct 18)
+  mean joint error 0.8375

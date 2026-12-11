@@ -1,0 +1,3 @@
+Task,ECE test set vs weak label,ECE gold sample vs weak label,ECE gold sample vs gold label [95% CI],Mean confidence (gold),Accuracy vs gold
+Emotion,0.052,0.149,"0.627 [0.538, 0.709]",0.894,0.270
+Aspect,0.043,0.046,"0.412 [0.329, 0.507]",0.948,0.538

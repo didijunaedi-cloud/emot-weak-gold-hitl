@@ -1,0 +1,5 @@
+seed,emo_agree_weak,emo_agree_gold,asp_agree_weak,asp_agree_gold,emo_disagree_n,emo_disagree_gold,asp_disagree_n,asp_disagree_gold
+42,0.6429,0.6299,0.8696,0.6061,61,0.4806,52,0.553
+13,0.6201,0.5525,0.8478,0.6202,61,0.558,52,0.6047
+27,0.6299,0.6448,0.7704,0.5483,61,0.4797,52,0.5656
+55,0.712,0.5029,0.837,0.5231,61,0.5435,52,0.6507

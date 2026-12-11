@@ -1,0 +1,6 @@
+Class,n gold,"F1 (mean ± SD, 4 seeds)",95% bootstrap CI
+Battery Performance,23,0.443 ± 0.013,"[0.265, 0.593]"
+Charging Ease,9,0.131 ± 0.004,"[0.000, 0.382]"
+Subsidy Price,8,0.387 ± 0.014,"[0.000, 0.670]"
+Infrastructure,54,0.684 ± 0.013,"[0.577, 0.774]"
+Aftersales,6,0.365 ± 0.027,"[0.000, 0.712]"

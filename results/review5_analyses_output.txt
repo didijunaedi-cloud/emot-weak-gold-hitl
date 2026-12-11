@@ -1,0 +1,24 @@
+1. Reliability / Brier (4-seed mean, 10 equal-count bins)
+   task          reference  mean_conf  accuracy   gap  ece_equalcount  brier  reliability  resolution  uncertainty
+emotion weak (test, n=761)      0.931     0.882 0.050           0.051  0.090        0.006       0.018        0.104
+emotion       gold (n=100)      0.894     0.270 0.624           0.624  0.591        0.415       0.019        0.197
+ aspect weak (test, n=761)      0.956     0.914 0.042           0.044  0.071        0.005       0.012        0.079
+ aspect       gold (n=100)      0.948     0.538 0.410           0.410  0.414        0.194       0.029        0.249
+2. Per-class gold (precision/recall/F1 = 4-seed mean; counts seed 42)
+   task                 cls  gold_n  predicted_n_seed42  precision  recall    f1
+emotion               Angry       6                  14      0.106   0.208 0.140
+emotion                 Sad       5                   9      0.119   0.200 0.149
+emotion                Fear      22                  17      0.452   0.364 0.403
+emotion               Happy      15                  14      0.142   0.133 0.137
+emotion                Love       5                  17      0.120   0.400 0.184
+emotion           Surprised       4                  10      0.021   0.062 0.031
+emotion             Neutral      43                  19      0.592   0.291 0.389
+ aspect Battery Performance      23                  29      0.392   0.511 0.443
+ aspect       Charging Ease       9                   7      0.161   0.111 0.131
+ aspect       Subsidy Price       8                   8      0.402   0.375 0.387
+ aspect      Infrastructure      54                  52      0.702   0.667 0.684
+ aspect          Aftersales       6                   4      0.408   0.333 0.365
+3. Agreement
+   task  test_ensemble_vs_lexicon  gold_ensemble_vs_lexicon  gold_ensemble_vs_gold  gold_lexicon_vs_gold
+emotion                     0.882                     0.753                  0.270                  0.23
+ aspect                     0.914                     0.912                  0.538                  0.53

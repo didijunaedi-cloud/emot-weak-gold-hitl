@@ -1,0 +1,9 @@
+Seed,Task,Best single (val F1),Both correct,Ensemble only,Best only,Both wrong,McNemar exact p
+42,Emotion,INDOBERT,24,3,3,70,1.000
+42,Aspect,INDOBERT,52,3,1,44,0.625
+13,Emotion,INDOBERT,23,4,3,70,1.000
+13,Aspect,INDOBERT,52,1,2,45,1.000
+27,Emotion,INDOBERT,21,4,1,74,0.375
+27,Aspect,INDOBERT,52,2,0,46,0.500
+55,Emotion,INDOBERT,27,2,2,69,1.000
+55,Aspect,INDOBERT,50,3,3,44,1.000

@@ -1,0 +1,5 @@
+emo_agree_n,emo_agree_auc_emo,emo_agree_acc_emo,asp_agree_n,asp_agree_auc_asp,asp_agree_acc_asp,both_agree_n,both_agree_auc_emo,both_agree_acc_emo,both_agree_auc_asp,both_agree_acc_asp
+39,0.6299,0.2821,48,0.6061,0.6875,22,0.6353,0.2273,0.641,0.5909
+39,0.5525,0.3077,48,0.6202,0.6875,22,0.5417,0.2727,0.5556,0.5909
+39,0.6448,0.2564,48,0.5483,0.7083,22,0.6353,0.2273,0.5128,0.5909
+39,0.5029,0.359,48,0.5231,0.7083,22,0.5143,0.3182,0.547,0.5909

@@ -1,0 +1,15 @@
+order,weak_changed_all,weak_changed_test,proxy_macroF1_gold,proxy_acc_gold,Happy_to_Love,Fear_to_Angry
+original (Angry>Sad>Fear>Love>Happy>Surprised),0.0,0.0,0.2559,0.32,7,6
+pre-patch (Happy before Love),0.0292,0.0342,0.3217,0.38,1,6
+reversed,0.1699,0.1656,0.227,0.3,1,2
+random permutation 1 (SEN>MAR>TAK>SED>TER>CIN),0.1068,0.1064,0.3139,0.35,0,2
+random permutation 2 (TAK>CIN>TER>SEN>MAR>SED),0.117,0.1078,0.1687,0.26,8,2
+random permutation 3 (SED>TER>SEN>MAR>TAK>CIN),0.1312,0.1301,0.2913,0.32,0,3
+random permutation 4 (CIN>MAR>SEN>SED>TER>TAK),0.0531,0.0499,0.1949,0.27,8,5
+random permutation 5 (SED>SEN>CIN>TER>MAR>TAK),0.1115,0.1117,0.2937,0.33,0,2
+random permutation 6 (CIN>SED>MAR>TAK>SEN>TER),0.0387,0.0368,0.2537,0.32,8,5
+random permutation 7 (CIN>TER>TAK>MAR>SEN>SED),0.1047,0.0959,0.1909,0.29,8,5
+random permutation 8 (TER>CIN>TAK>SEN>MAR>SED),0.1365,0.1235,0.1906,0.28,8,2
+random permutation 9 (MAR>TER>CIN>SED>SEN>TAK),0.0613,0.0565,0.2307,0.28,6,6
+random permutation 10 (MAR>TER>SEN>SED>TAK>CIN),0.0905,0.0959,0.2908,0.33,1,6
+random choice weighted by keyword hits,0.0941,0.0854,0.2736,0.31,4,5

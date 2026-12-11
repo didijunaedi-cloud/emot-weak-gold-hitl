@@ -1,0 +1,3 @@
+Task,P(prediction = lexicon label),P(prediction = gold label),AUROC conf → agrees with lexicon,AUROC conf → correct vs gold,Difference [95% CI],Spearman conf~agree,Spearman conf~correct
+Emotion,0.75,0.27,0.666,0.545,"+0.121 [-0.039, +0.270]",+0.25,+0.07
+Aspect,0.91,0.54,0.818,0.567,"+0.251 [+0.096, +0.399]",+0.31,+0.12

@@ -1,0 +1,13 @@
+1. Post-stratified four-seed mean, cross-seed bootstrap 95pct CI (B=5000)
+           metric  four_seed_mean    lo    hi
+              HER           0.512 0.332 0.692
+routing precision           0.547 0.389 0.853
+             lift           0.986 0.755 1.514
+    AUROC emotion           0.690 0.494 0.876
+     AUROC aspect           0.585 0.370 0.736
+2. Attenuation, higher noise
+   task  assumed_true_acc  agreement_used  noise_a  auroc_true_ref  auroc_noisy_ref    lo    hi  observed_gold
+emotion             0.840            0.34    0.554           0.824            0.585 0.477 0.696          0.545
+emotion             0.600            0.34    0.554           0.825            0.663 0.554 0.769          0.545
+ aspect             0.885            0.32    0.510           0.835            0.553 0.440 0.664          0.567
+ aspect             0.700            0.32    0.510           0.835            0.613 0.498 0.725          0.567

@@ -1,0 +1,35 @@
+=== A. Aspect fallback ===
+train n 2281 aspect fallback (no keyword) share 0.424 ; share of weak Infrastructure labels that are fallback 0.895
+val n 761 aspect fallback (no keyword) share 0.435 ; share of weak Infrastructure labels that are fallback 0.914
+test n 761 aspect fallback (no keyword) share 0.442 ; share of weak Infrastructure labels that are fallback 0.931
+gold merged 100 unmatched 0
+gold aspect fallback n 44 matched n 56
+gold Infrastructure rate: fallback 0.70, matched 0.41
+                           n  acc_gold  auroc_conf_gold  macroF1
+subset                                                          
+all                    100.0     0.538            0.567    0.402
+fallback (no keyword)   44.0     0.693            0.661    0.240
+keyword matched         56.0     0.415            0.542    0.374
+matched n 56 Infra->Battery 8 Battery->Infra 2 errors 32
+fallback n 44 Infra->Battery 0 Battery->Infra 8 errors 13
+=== B. Emotion priority ===
+comments matching >=2 emotion classes: train/val/test 0.170 / gold 0.440 ; matching >=1: 0.472
+                                          order  weak_changed_all  weak_changed_test  proxy_macroF1_gold  proxy_acc_gold  Happy_to_Love  Fear_to_Angry
+ original (Angry>Sad>Fear>Love>Happy>Surprised)             0.000              0.000               0.256            0.32              7              6
+                  pre-patch (Happy before Love)             0.029              0.034               0.322            0.38              1              6
+                                       reversed             0.170              0.166               0.227            0.30              1              2
+ random permutation 1 (SEN>MAR>TAK>SED>TER>CIN)             0.107              0.106               0.314            0.35              0              2
+ random permutation 2 (TAK>CIN>TER>SEN>MAR>SED)             0.117              0.108               0.169            0.26              8              2
+ random permutation 3 (SED>TER>SEN>MAR>TAK>CIN)             0.131              0.130               0.291            0.32              0              3
+ random permutation 4 (CIN>MAR>SEN>SED>TER>TAK)             0.053              0.050               0.195            0.27              8              5
+ random permutation 5 (SED>SEN>CIN>TER>MAR>TAK)             0.111              0.112               0.294            0.33              0              2
+ random permutation 6 (CIN>SED>MAR>TAK>SEN>TER)             0.039              0.037               0.254            0.32              8              5
+ random permutation 7 (CIN>TER>TAK>MAR>SEN>SED)             0.105              0.096               0.191            0.29              8              5
+ random permutation 8 (TER>CIN>TAK>SEN>MAR>SED)             0.136              0.124               0.191            0.28              8              2
+ random permutation 9 (MAR>TER>CIN>SED>SEN>TAK)             0.061              0.057               0.231            0.28              6              6
+random permutation 10 (MAR>TER>SEN>SED>TAK>CIN)             0.090              0.096               0.291            0.33              1              6
+         random choice weighted by keyword hits             0.094              0.085               0.274            0.31              4              5
+lexicon vs gold (acc, macro-F1): [('original', 0.23, 0.192), ('pre-patch', 0.33, 0.306), ('reversed', 0.31, 0.271)]
+=== C. lexicon-match structure, test vs gold ===
+test n 761 emo match>=1 0.469 emo match>=2 0.166 aspect fallback 0.442
+gold n 100 emo match>=1 0.930 emo match>=2 0.440 aspect fallback 0.440
