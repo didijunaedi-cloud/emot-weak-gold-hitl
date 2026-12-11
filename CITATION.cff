@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+license: MIT
+message: "If you use this repository, please cite the paper."
+title: "Weak versus Gold Labels: Human-in-the-Loop Routing Diagnosis for Emotion and Aspect Classification of Indonesian Text"
+authors:
+  - family-names: Junaedi
+    given-names: Didi
+  - family-names: Pujiyanto
+    given-names: Eko
+  - family-names: Hisjam
+    given-names: Muh
+  - family-names: Damayanti
+    given-names: Retno Wulan
+# TODO: add DOI / journal / year after acceptance; TODO: add Zenodo DOI of this repository
+# Data files (data/, results/, figures/) are licensed CC BY 4.0; see LICENSE-DATA.
